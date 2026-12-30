@@ -1,0 +1,5 @@
+body: //div[@id="comic"]
+prune: no
+web_view_load: yes
+
+test_url: http://deathbulge.com/#/comics/442
